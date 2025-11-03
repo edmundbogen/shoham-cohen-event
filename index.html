@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Podcast with Shoham Cohen - Nova Festival Survivor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', 'Lato', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background: #1a3e5c;
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: #00a8e1;
+        }
+
+        .flag-banner {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            opacity: 0.95;
+        }
+
+        .event-type {
+            font-size: 16px;
+            font-weight: 400;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            color: #00a8e1;
+        }
+
+        .main-title {
+            font-size: 48px;
+            font-weight: 300;
+            margin-bottom: 16px;
+            line-height: 1.2;
+            letter-spacing: 0.02em;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            font-weight: 300;
+            margin-top: 16px;
+            opacity: 0.95;
+            letter-spacing: 0.01em;
+        }
+
+        .event-details {
+            background: #ffffff;
+            padding: 48px 40px;
+            text-align: center;
+            border-left: 5px solid #00a8e1;
+        }
+
+        .date-time {
+            display: inline-block;
+            margin: 16px 32px;
+        }
+
+        .detail-label {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .detail-value {
+            font-size: 32px;
+            color: #1a3e5c;
+            font-weight: 400;
+        }
+
+        .platform {
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid #e8e8e8;
+        }
+
+        .platform-value {
+            font-size: 24px;
+            color: #00a8e1;
+            font-weight: 500;
+        }
+
+        .bio-section {
+            padding: 64px 40px;
+            position: relative;
+        }
+
+        .bio-section::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 64px;
+            bottom: 64px;
+            width: 4px;
+            background: #00a8e1;
+        }
+
+        .section-title {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 24px;
+            text-align: center;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .guest-name {
+            font-size: 42px;
+            color: #1a3e5c;
+            text-align: center;
+            margin-bottom: 12px;
+            font-weight: 300;
+            letter-spacing: 0.02em;
+        }
+
+        .guest-title {
+            font-size: 18px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 48px;
+            font-weight: 400;
+        }
+
+        .bio-text {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 24px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .highlight-box {
+            background: #f4f4f4;
+            border-left: 5px solid #00a8e1;
+            padding: 32px;
+            margin: 48px 0;
+        }
+
+        .highlight-text {
+            font-size: 19px;
+            color: #1a3e5c;
+            font-weight: 400;
+            line-height: 1.7;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-section {
+            background: #1a3e5c;
+            padding: 64px 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: #00a8e1;
+        }
+
+        .cta-text {
+            font-size: 20px;
+            color: white;
+            margin-bottom: 32px;
+            font-weight: 300;
+            letter-spacing: 0.01em;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 16px 48px;
+            background: #00a8e1;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            border-radius: 2px;
+            transition: all 0.3s;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .cta-button:hover {
+            background: #0093c7;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 168, 225, 0.3);
+        }
+
+        .footer {
+            background: #1a3e5c;
+            color: white;
+            padding: 32px 40px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 300;
+        }
+
+        .footer-note {
+            margin-top: 12px;
+            opacity: 1;
+            color: #ffffff;
+        }
+
+        .zoom-note {
+            margin-top: 16px;
+            font-size: 15px;
+            color: #00a8e1;
+            font-weight: 400;
+        }
+
+        .hosted-by {
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            opacity: 0.9;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+            }
+            .cta-button {
+                background: #00a8e1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 40px 24px;
+            }
+            .main-title {
+                font-size: 32px;
+            }
+            .subtitle {
+                font-size: 18px;
+            }
+            .detail-value {
+                font-size: 24px;
+            }
+            .guest-name {
+                font-size: 32px;
+            }
+            .bio-section {
+                padding: 48px 24px;
+            }
+            .date-time {
+                display: block;
+                margin: 16px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Flag Banner -->
+        <img src="download.jpg" alt="Israel Flag" class="flag-banner">
+
+        <!-- Header -->
+        <div class="header">
+            <div class="event-type">Live Podcast Event</div>
+            <h1 class="main-title">A Story of Survival & Hope</h1>
+            <p class="subtitle">From Tragedy to Triumph: The Nova Festival Story</p>
+        </div>
+
+        <!-- Event Details -->
+        <div class="event-details">
+            <div class="date-time">
+                <div class="detail-label">Date</div>
+                <div class="detail-value">Friday, November 7th</div>
+            </div>
+            <div class="date-time">
+                <div class="detail-label">Time</div>
+                <div class="detail-value">12:00 PM ET</div>
+            </div>
+            <div class="platform">
+                <div class="detail-label">Platform</div>
+                <div class="platform-value">Live on Zoom</div>
+            </div>
+        </div>
+
+        <!-- Nova Festival Aftermath Image -->
+        <div style="width: 100%; margin: 0; padding: 0;">
+            <img src="nova_aftermath.jpg" alt="Nova Festival Aftermath" style="width: 100%; height: auto; display: block; object-fit: cover; max-height: 400px;">
+        </div>
+
+        <!-- Bio Section -->
+        <div class="bio-section">
+            <h2 class="section-title">Featured Guest</h2>
+            <h3 class="guest-name">Shoham Cohen</h3>
+            <p class="guest-title">Survivor of the October 7th Nova Music Festival Attack</p>
+
+            <p class="bio-text">
+                Shoham Cohen is a survivor of the October 7th, 2023 Hamas attack at the Nova Music Festival in Israel. At just 22 years old, Shoham spent hours evading gunfire and rocket-propelled grenade attacks after terrorists stormed the festival, eventually being rescued by the Israeli Defense Forces.
+            </p>
+
+            <p class="bio-text">
+                Since then, Shoham has traveled internationally, sharing his powerful story of survival, resilience, and hope. Through speaking engagements at universities, community events, and interfaith gatherings, he inspires others to find light after tragedy and turn pain into purpose.
+            </p>
+
+            <div class="highlight-box">
+                <p class="highlight-text">
+                    "Shoham's message emphasizes the importance of connection, love, and helping others heal after trauma, encouraging audiences to continue sharing light with the world."
+                </p>
+            </div>
+
+            <p class="bio-text">
+                Join us for this intimate conversation as Shoham shares his remarkable journey of resilience and his mission to inspire hope in the face of unimaginable adversity.
+            </p>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="cta-section">
+            <p class="cta-text">Don't miss this powerful and inspiring conversation</p>
+            <a href="https://us02web.zoom.us/j/82626432262" class="cta-button">Join Zoom Event</a>
+            <p class="zoom-note">Meeting ID: 826 2643 2262</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>This is a free event open to all</p>
+            <p class="footer-note">For more information, please contact the event organizer</p>
+            <div class="hosted-by">Hosted by Edmund Bogen</div>
+        </div>
+    </div>
+</body>
+</html>
