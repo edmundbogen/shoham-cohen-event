@@ -269,28 +269,119 @@
             }
         }
 
+        .top-cta-section {
+            background: #1a3e5c;
+            padding: 24px 40px;
+            text-align: center;
+            border-top: 3px solid #00a8e1;
+        }
+
+        .top-cta-label {
+            font-size: 18px;
+            color: #ffffff;
+            letter-spacing: 0.02em;
+            margin-bottom: 16px;
+            font-weight: 400;
+            line-height: 1.4;
+        }
+
+        .top-cta-button {
+            display: inline-block;
+            padding: 16px 48px;
+            background: #00a8e1;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: all 0.3s;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            box-shadow: 0 4px 12px rgba(0, 168, 225, 0.3);
+        }
+
+        .top-cta-button:hover {
+            background: #0093c7;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 168, 225, 0.4);
+        }
+
+        .top-cta-date {
+            font-size: 15px;
+            color: #ffffff;
+            margin-top: 12px;
+            font-weight: 400;
+            opacity: 0.95;
+        }
+
+        .exclusive-badge {
+            display: inline-block;
+            background: #c41230;
+            color: white;
+            padding: 8px 20px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            border-radius: 2px;
+        }
+
         @media (max-width: 600px) {
             .header {
-                padding: 40px 24px;
+                padding: 40px 20px;
             }
             .main-title {
-                font-size: 32px;
+                font-size: 28px;
             }
             .subtitle {
-                font-size: 18px;
+                font-size: 16px;
             }
             .detail-value {
-                font-size: 24px;
+                font-size: 22px;
             }
             .guest-name {
-                font-size: 32px;
+                font-size: 28px;
             }
             .bio-section {
-                padding: 48px 24px;
+                padding: 40px 20px;
+            }
+            .bio-text {
+                font-size: 16px;
             }
             .date-time {
                 display: block;
                 margin: 16px 0;
+            }
+            .event-details {
+                padding: 32px 20px;
+            }
+            .cta-section {
+                padding: 48px 20px;
+            }
+            .top-cta-section {
+                padding: 20px 16px;
+            }
+            .top-cta-button {
+                padding: 16px 40px;
+                font-size: 14px;
+                width: 100%;
+                max-width: 280px;
+            }
+            .highlight-text {
+                font-size: 17px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .main-title {
+                font-size: 24px;
+            }
+            .subtitle {
+                font-size: 15px;
+            }
+            .detail-value {
+                font-size: 20px;
             }
         }
     </style>
@@ -298,11 +389,18 @@
 <body>
     <div class="container">
         <!-- Flag Banner -->
-        <img src="download.jpg" alt="Israel Flag" class="flag-banner">
+        <img src="https://raw.githubusercontent.com/edmundbogen/shoham-cohen-event/main/download.jpg" alt="Israel Flag" class="flag-banner">
+
+        <!-- Top CTA Section -->
+        <div class="top-cta-section">
+            <div class="top-cta-label">Live Meeting with Nova Survivor</div>
+            <a href="https://us02web.zoom.us/meeting/register/sg1Q15FjSfyuuRhgp1GLnQ" class="top-cta-button">Register Now</a>
+            <div class="top-cta-date">Friday, November 7th at 12PM Eastern</div>
+        </div>
 
         <!-- Header -->
         <div class="header">
-            <div class="event-type">Live Podcast Event</div>
+            <div class="event-type">Live Podcast Event • Limited Attendance</div>
             <h1 class="main-title">A Story of Survival & Hope</h1>
             <p class="subtitle">From Tragedy to Triumph: The Nova Festival Story</p>
         </div>
@@ -325,11 +423,12 @@
 
         <!-- Nova Festival Aftermath Image -->
         <div style="width: 100%; margin: 0; padding: 0;">
-            <img src="nova_aftermath.jpg" alt="Nova Festival Aftermath" style="width: 100%; height: auto; display: block; object-fit: cover; max-height: 400px;">
+            <img src="https://raw.githubusercontent.com/edmundbogen/shoham-cohen-event/main/nova_aftermath.jpg" alt="Nova Festival Aftermath" style="width: 100%; height: auto; display: block; object-fit: cover; max-height: 400px;">
         </div>
 
         <!-- Bio Section -->
         <div class="bio-section">
+            <div class="exclusive-badge">🔴 Live & Exclusive</div>
             <h2 class="section-title">Featured Guest</h2>
             <h3 class="guest-name">Shoham Cohen</h3>
             <p class="guest-title">Survivor of the October 7th Nova Music Festival Attack</p>
@@ -339,30 +438,30 @@
             </p>
 
             <p class="bio-text">
-                Since then, Shoham has traveled internationally, sharing his powerful story of survival, resilience, and hope. Through speaking engagements at universities, community events, and interfaith gatherings, he inspires others to find light after tragedy and turn pain into purpose.
+                Since that day, Shoham has traveled internationally, sharing his powerful story of survival, resilience, and hope. Through speaking engagements at universities, community events, and interfaith gatherings, he inspires others to find light after tragedy and turn pain into purpose.
             </p>
 
             <div class="highlight-box">
                 <p class="highlight-text">
-                    "Shoham's message emphasizes the importance of connection, love, and helping others heal after trauma, encouraging audiences to continue sharing light with the world."
+                    "This is your exclusive opportunity to hear Shoham's firsthand account of survival, resilience, and his mission to inspire hope in the face of unimaginable adversity. Don't miss this rare, intimate conversation."
                 </p>
             </div>
 
             <p class="bio-text">
-                Join us for this intimate conversation as Shoham shares his remarkable journey of resilience and his mission to inspire hope in the face of unimaginable adversity.
+                <strong>Space is limited.</strong> This invite-only event offers a unique chance to engage directly with Shoham and hear his message of connection, love, and healing after trauma.
             </p>
         </div>
 
         <!-- Call to Action -->
         <div class="cta-section">
-            <p class="cta-text">Don't miss this powerful and inspiring conversation</p>
-            <a href="https://us02web.zoom.us/meeting/register/sg1Q15FjSfyuuRhgp1GLnQ" class="cta-button">Register for Event</a>
-            <p class="zoom-note">Zoom link will be provided upon registration</p>
+            <p class="cta-text">Secure Your Exclusive Access Now • Limited Spots Available</p>
+            <a href="https://us02web.zoom.us/meeting/register/sg1Q15FjSfyuuRhgp1GLnQ" class="cta-button">Claim Your Invitation</a>
+            <p class="zoom-note">🔴 Live event • Private Zoom link sent upon registration</p>
         </div>
 
         <!-- Footer -->
         <div class="footer">
-            <p>This is a free event open to all</p>
+            <p>Exclusive Invite-Only Event • Complimentary Access</p>
             <p class="footer-note">For more information, please contact the event organizer</p>
             <div class="hosted-by">Hosted by Edmund Bogen</div>
         </div>
